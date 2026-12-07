@@ -1,190 +1,175 @@
 # 👋 Hola, soy Julia Daniela Rodriguez
 
-## Desarrolladora de Software | Java | Spring Boot | Arquitectura de Software
+## Software Developer | Backend · Full Stack · IA aplicada
 
-Soy desarrolladora de software con foco en el desarrollo backend utilizando **Java** y **Spring Boot**, aunque disfruto participar en todo el ciclo de vida de una aplicación, desde el diseño de la arquitectura hasta la implementación del frontend, la documentación técnica y la integración entre servicios.
+Soy desarrolladora de software con foco en **Backend con Java y Spring Boot**, y experiencia participando en el desarrollo de soluciones full stack, APIs REST, plataformas SaaS y procesos de automatización.
 
-Durante mi última experiencia desarrollé de forma individual una plataforma SaaS completa, construyendo la arquitectura, el backend, el frontend y procesos de automatización mediante Inteligencia Artificial y scraping.
+Me interesa construir software mantenible y alineado con las necesidades del negocio: comprender el problema, analizar reglas y dependencias, diseñar una solución, implementarla, documentarla y verificar sus resultados.
 
-Me interesa crear software mantenible, escalable y alineado con las necesidades del negocio, aplicando buenas prácticas de ingeniería y aprendiendo continuamente nuevas tecnologías.
+También incorporo herramientas de inteligencia artificial en mi flujo de trabajo y en los productos que desarrollo. Utilizo entornos asistidos por IA como apoyo para construir y revisar software, manteniendo el criterio técnico sobre las decisiones y la validación de los resultados.
+
+Actualmente curso la **Tecnicatura Superior en Análisis Funcional en Sistemas Informáticos** y continúo profundizando mis conocimientos en arquitectura de software, desarrollo backend e IA aplicada.
 
 ---
 
-# 🚀 Tecnologías
+## 🧰 Tecnologías y herramientas
 
 ### Backend
-
 - Java
 - Spring Boot
 - Spring Security
-- Spring Data JPA
-- Hibernate
-- REST APIs
+- Spring Data JPA / Hibernate
+- Node.js
+- APIs REST
 - JWT
 - OpenAPI / Swagger
 
 ### Frontend
-
 - React
-- JavaScript
 - TypeScript
-- HTML
-- CSS
+- JavaScript
+- HTML5
+- CSS3
 
 ### Bases de datos
-
 - PostgreSQL
 - MySQL
-
-### DevOps
-
-- Docker
-- Azure DevOps
+- Supabase
 - Flyway
-- Git
-- GitHub
 
-### Arquitectura
-
+### Arquitectura y diseño
 - Arquitectura Hexagonal
-- Arquitectura en Capas
 - Clean Architecture
+- Arquitectura en Capas
 - Modularización
-- Diseño de APIs REST
+- Modelado de dominio
+- Diseño de APIs
 
-### IA y Automatización
-
-- Integración de LLMs
-- Automatización documental
-- Scraping
-- Procesamiento de datos
-
----
-
-# 💼 Proyectos destacados
-
-## 🌍 Forte Innovation Consulting *(Intern Full Stack AI Developer)*
-
-Durante mi pasantía desarrollé una plataforma SaaS desde cero para la búsqueda y análisis de oportunidades de financiamiento.
-
-Participé en:
-
-- Diseño de arquitectura
-- Backend con Spring Boot
-- Frontend en React
-- Microservicios en Node.js
-- Automatización mediante IA
-- Scraping
-- Documentación OpenAPI
-- Análisis funcional
-- Documentación técnica
-
----
-
-## 🐾 PettiWay
-
-Plataforma colaborativa para la gestión integral de mascotas, diseñada para conectar propietarios con distintos servicios relacionados con el bienestar animal.
-
-### Tecnologías
-
-- Java
-- Spring Boot
-- Spring Security
-- JWT
-- PostgreSQL
-- Google Maps API
-- WebSockets
-
----
-
-## 🏥 VollMed — Sistema de Gestión Clínica
-
-Proyecto orientado al diseño de un sistema para la administración de clínicas médicas, implementando procesos propios del dominio sanitario mediante una arquitectura basada en Spring Boot.
-
-### Aspectos destacados
-
-- Modelado de entidades y reglas de negocio.
-- Seguridad mediante Spring Security y JWT.
-- Gestión de agendas médicas.
-- Persistencia con PostgreSQL.
-- Migraciones controladas con Flyway.
-- Documentación OpenAPI.
-- Dockerización de la aplicación.
-
----
-
-## 🎓 ClassKit
-
-Sistema de gestión escolar.
-
-Tecnologías:
-
-- Java
-- Spring Boot
-- React
-- PostgreSQL
+### Testing, calidad y herramientas
+- JUnit
+- Mockito
+- Vitest
+- Playwright
 - Docker
+- Git / GitHub
+- Azure DevOps
+- ESLint / Prettier
+
+### Inteligencia Artificial aplicada al desarrollo
+- **Antigravity:** entorno principal de desarrollo asistido por IA.
+- **Claude:** modelo utilizado dentro de Antigravity.
+- **ChatGPT / OpenAI:** contraste de información, análisis y verificación de resultados.
+- **Gemini:** uso e integración en soluciones de software.
+- **OpenRouter:** integración de modelos mediante API en aplicaciones y microservicios.
+- **GitHub Copilot:** asistente de programación.
 
 ---
 
-## 📚 Literalura — Biblioteca Digital con Inteligencia Artificial
+## 💼 Experiencia
 
-Aplicación web full stack que evolucionó desde un challenge académico hasta una plataforma completa para búsqueda, gestión y recomendación de libros, incorporando procesamiento asíncrono, integración con APIs externas e Inteligencia Artificial.
+### 🌍 Forte Innovation Consulting — Full Stack & AI Developer (Pasantía)
+*Marzo 2026 – Junio 2026*
 
-**Aspectos destacados**
+Participé en el diseño y desarrollo de una plataforma SaaS para la búsqueda y gestión de oportunidades de financiamiento.
 
-- Arquitectura basada en Spring Boot y PostgreSQL.
-- Integración con la API pública Gutendex.
-- Sistema de IA con estrategia de fallback entre OpenRouter y Google Gemini.
-- Procesamiento concurrente mediante Virtual Threads.
-- Caché, paginación y optimización de consultas.
-- Dockerización completa de la aplicación.
-- Despliegue público en Render.
----
+**Trabajo realizado:**
+- Desarrollo backend con Java y Spring Boot, utilizando Arquitectura Hexagonal.
+- Implementación de funcionalidades de frontend con React.
+- Desarrollo de un microservicio en Node.js para análisis documental con LLMs.
+- Integración de proveedores de IA con mecanismos de resiliencia y fallback.
+- Automatización de procesos de scraping y procesamiento de información.
+- Documentación técnica y funcional, incluyendo OpenAPI.
 
-## 💬 ForoHub
+### 🔎 No Country Fellowship — Backend & Full Stack Developer
+*Octubre 2026 – Diciembre 2026*
 
-API REST para foros educativos.
+Participé en el desarrollo de una solución para detectar y centralizar oportunidades laborales junior del sector tecnológico.
 
-Incluye:
+**Trabajo realizado:**
+- Desarrollo de motores de scraping reutilizables para sitios SSR, SPA y APIs REST.
+- Integración de 21 fuentes activas e ingesta de 1.440 vacantes.
+- Persistencia transaccional, normalización de URLs y deduplicación.
+- Auditoría de ejecuciones y generación de reportes HTML/CSV.
+- Validación de datos con Zod y pruebas automatizadas con Vitest.
+- Participación en el diseño modular, documentación y flujos de elegibilidad asistidos por IA.
 
-- Spring Security
-- JWT
-- Autorización
-- Persistencia
-
----
-
-# 🌱 Actualmente
-
-Actualmente continúo profundizando conocimientos en:
-
-- Arquitectura de Software
-- Cloud Computing
-- Inteligencia Artificial aplicada al desarrollo
-- Sistemas Distribuidos
-- Buenas prácticas de ingeniería
+**Repositorio:** [reporte-vacantes-nocountry](https://github.com/JuliaDaniR/reporte-vacantes-nocountry)
 
 ---
 
-# 📫 Contacto
+## 🚀 Proyectos destacados
 
-📧 **Email**
+### 🏥 VollMed — API de gestión clínica
 
-julidrz@hotmail.com.ar
+API para la administración de médicos, pacientes, turnos, consultas e historias clínicas.
 
-💼 **LinkedIn**
+- Java y Spring Boot.
+- Spring Security, JWT y refresh tokens.
+- Persistencia con JPA/Hibernate y migraciones con Flyway.
+- Documentación OpenAPI.
+- Asistente de IA para redacción clínica, con estrategia de fallback entre proveedores.
 
-https://www.linkedin.com/in/julia-daniela-rodriguez
+**Repositorio:** [clinicaVollMed](https://github.com/JuliaDaniR/clinicaVollMed)  
 
-🌐 **Portfolio**
+### 📚 LiterAlura — Biblioteca digital con IA
 
-https://juliadanir.github.io/mi-portfolio/
+Aplicación web desarrollada con Java 21 y Spring Boot que permite buscar, guardar y explorar libros de dominio público mediante la API Gutendex.
 
-🐙 **GitHub**
+- Persistencia en PostgreSQL.
+- Integración de modelos mediante OpenRouter y Google Gemini.
+- Asistente conversacional y generación de resúmenes y etiquetas.
+- Procesamiento asíncrono con Virtual Threads y CompletableFuture.
+- Caché y paginación.
 
-https://github.com/JuliaDaniR
+**Repositorio:** [literalura](https://github.com/JuliaDaniR/literalura)  
+
+### 🐾 PettiWay — Backend para plataforma de servicios para mascotas
+
+Proyecto colaborativo de backend para una plataforma de servicios y gestión de mascotas.
+
+- Java 21 y Spring Boot.
+- Spring Security y autenticación.
+- API REST/GraphQL.
+- MySQL, JPA y documentación OpenAPI.
+- WebSockets e integración con servicios externos.
+
+**Repositorio:** [PettiWay](https://github.com/JuliaDaniR/PettiWay)
 
 ---
 
-⭐ Siempre estoy buscando nuevos desafíos donde pueda seguir construyendo software, aprender de otros desarrolladores y aportar soluciones con impacto.
+## 🤖 Cómo trabajo con IA
+
+La inteligencia artificial forma parte de mi flujo de trabajo, tanto como herramienta de desarrollo como dentro de las aplicaciones que construyo.
+
+Mi enfoque incluye:
+- Proporcionar contexto y objetivos claros antes de solicitar una implementación.
+- Descomponer problemas y trabajar de manera iterativa.
+- Contrastar respuestas y alternativas cuando una decisión lo requiere.
+- Revisar cambios y resultados en lugar de asumir que una respuesta de IA es correcta.
+- Utilizar pruebas, documentación y criterios técnicos para validar las soluciones.
+
+Me interesa especialmente la aplicación de IA en el desarrollo de software, la automatización de procesos y la integración de modelos de lenguaje en productos.
+
+---
+
+## 🌱 Actualmente
+
+Continúo profundizando en:
+- Arquitectura y diseño de software.
+- Análisis funcional y modelado de soluciones.
+- Desarrollo backend con Java y Spring Boot.
+- Inteligencia artificial aplicada al desarrollo.
+- Sistemas distribuidos, automatización y calidad de software.
+
+---
+
+## 📫 Contacto
+
+- **Email:** [julidrz@hotmail.com.ar](mailto:julidrz@hotmail.com.ar)
+- **LinkedIn:** [linkedin.com/in/julia-daniela-rodriguez](https://www.linkedin.com/in/julia-daniela-rodriguez/)
+- **Portfolio:** [mi-portfolio-inky-three.vercel.app](https://mi-portfolio-inky-three.vercel.app/)
+- **GitHub:** [github.com/JuliaDaniR](https://github.com/JuliaDaniR)
+
+---
+
+⭐ Me interesa participar en equipos donde pueda aportar criterio técnico, aprender continuamente y construir soluciones de software que resuelvan problemas reales.
